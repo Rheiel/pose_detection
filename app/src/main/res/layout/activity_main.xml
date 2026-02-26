@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/gradient">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Exercises using Dumbbell"
+        android:textColor="@color/black"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="30dp"
+        android:gravity="center" />
+
+    <Button
+        android:id="@+id/userguide"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Go to Deadlift Activity"
+        android:backgroundTint="@android:color/white"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="10dp"
+        android:onClick="userguide" />
+
+
+    <Button
+        android:id="@+id/FrontRaiseGuide"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Go to Front Raise Activity"
+        android:backgroundTint="@android:color/white"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="10dp"
+        android:onClick="FrontRaiseGuide" />
+
+    <Button
+        android:id="@+id/GobletSquatGuide"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Go to Goblet Squat Activity"
+        android:backgroundTint="@android:color/white"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="10dp"
+        android:onClick="GobletSquatGuide" />
+
+    <Button
+        android:id="@+id/LateralRaiseGuide"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Go to Lateral Raise Activity"
+        android:backgroundTint="@android:color/white"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="10dp"
+        android:onClick="LateralRaiseGuide" />
+
+
+    <Button
+        android:id="@+id/HammerCurlGuide"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Go to Hammer Curl Activity"
+        android:backgroundTint="@android:color/white"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="10dp"
+        android:onClick="HammerCurlGuide" />
+
+
+
+</LinearLayout>

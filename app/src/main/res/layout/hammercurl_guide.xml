@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@drawable/gradient1">
+
+    <TextView
+        android:id="@+id/userGuideTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hammer Curl User Guide"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="@color/white" />
+
+    <TextView
+        android:id="@+id/subtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter your weight and select your fitness level to get recommendations."
+        android:textSize="16sp"
+        android:layout_marginBottom="20dp"
+        android:textColor="@color/white" />
+
+    <EditText
+        android:id="@+id/weightInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter your weight (kg)"
+        android:inputType="number"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white"
+        android:layout_marginBottom="16dp" />
+
+    <Spinner
+        android:id="@+id/fitnessLevelSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:id="@+id/recommendation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Recommendations will appear here."
+        android:textSize="16sp"
+        android:textColor="@color/white" />
+
+    <Button
+        android:id="@+id/previewButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Preview Video"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="@color/button_blue"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="10dp" />
+
+    <WebView
+        android:id="@+id/webView"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/submitButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Get Recommendation"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="@color/button_green"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="10dp"
+        android:onClick="getRecommendation" />
+
+    <Button
+        android:id="@+id/startButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Start"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="@color/button_green"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="10dp"
+        android:onClick="HammerCurl" />
+
+    <Button
+        android:id="@+id/backButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Back"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="@color/button_red"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="10dp"
+        android:onClick="goBack" />
+
+</LinearLayout>

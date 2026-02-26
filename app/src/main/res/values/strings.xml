@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">FitVision</string>
+    <string name="signup">Signup</string>
+    <string name="todo">TODO</string>
+    <string name="fitvision_logo">fitvisionlogo\n</string>
+    <string-array name="health_conditions">
+    <item>Asthma</item>
+    <item>Chronic Obstructive Pulmonary Disease</item>
+    <item>Lung Cancer</item>
+    <item>Heart Failure</item>
+    <item>Chronic Fatigue Syndrome</item>
+    <item>Metabolic myopathies</item>
+    <item>COVID</item>
+    <item>Diabetes</item>
+    <item>None</item>
+    </string-array>
+
+    <string-array name="fitness_levels">
+        <item>Beginner</item>
+        <item>Intermediate</item>
+        <item>Advanced</item>
+    </string-array>
+</resources>
